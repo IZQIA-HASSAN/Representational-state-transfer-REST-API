@@ -1,9 +1,21 @@
 const express = require('express')
 const router = express.Router();
+const logger = require("./middlewares/authmiddleware")
+
+const checker = require("./middlewares/authmiddleware")
 
 const usercontroller = require('../controllers/usercontroller.js')
 
 // get all users 
+    
+// router.get("/profile", auth, (req, res) => {
+//     res.json({ message: "User Profile", user: req.user });
+// });
+
+// router.get("/public", (req, res) => {
+//     res.send("Anyone can access this");
+// });
+// router.get("/message" , checker , usercontroller.message)
 
 router.get("/" , usercontroller.getalluser)
 

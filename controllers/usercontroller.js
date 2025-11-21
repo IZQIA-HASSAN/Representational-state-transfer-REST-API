@@ -8,6 +8,10 @@ let user = [
     },
 ]
 
+//      exports.message = ("/message" , (req ,res)=>{
+//     res.send("hell i am working ")
+// })
+
     exports.getalluser = ("/user" , (req ,res)=>{
         res.send(user)
     })
